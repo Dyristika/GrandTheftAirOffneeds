@@ -28,16 +28,44 @@
     <h2 style="color: white; font-size: 1.8rem; margin-bottom: 20px;">Доступные ресурспаки:</h2>
     
     <div style="display: flex; flex-direction: column; align-items: center; gap: 15px; max-width: 450px; margin: 0 auto 50px auto;">
+    
+    <!-- Стили для анимации и изменения цвета при наведении -->
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 15px; max-width: 450px; margin: 0 auto 20px auto;">
+    
+    <!-- Все стили кнопок теперь объявлены один раз -->
+    <style>
+        .pvp-button {
+            display: block; 
+            width: 100%; 
+            padding: 15px; 
+            background-color: #111; 
+            color: chartreuse; 
+            font-weight: bold; 
+            text-decoration: none; 
+            border: 2px solid chartreuse; 
+            border-radius: 8px; 
+            font-size: 1.2rem; 
+            text-align: center;
+            box-sizing: border-box;
+            transition: all 0.3s ease; 
+        }
+
+        .pvp-button:hover {
+            background-color: chartreuse; 
+            color: #111;                  
+            cursor: pointer;              
+            box-shadow: 0 0 15px chartreuse; 
+        }
+    </style>
         
-        <!-- Кнопка для вашего ресурспака -->
-        <a href="https://dyristika.github.io/GrandTheftAirOffneeds/res/minecraft/resourcespacks/iantar.zip" 
-           target="_blank" 
-           rel="noopener noreferrer" 
-           style="display: block; width: 100%; padding: 15px; background-color: #111; color: chartreuse; font-weight: bold; text-decoration: none; border: 2px solid chartreuse; border-radius: 8px; font-size: 1.2rem; transition: background 0.3s;">
-            Скачать ресурспак для сервера PVP 5 на 5
-        </a>
+    <!-- Первая кнопка -->
+    <a href="https://dyristika.github.io/GrandTheftAirOffneeds/res/minecraft/resourcespacks/iantar.zip" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       class="pvp-button">
+        Скачать ресурспак для сервера PVP 5 на 5
+    </a>
 
-    </div>
-
+</div>
 </body>
 </html>
