@@ -284,13 +284,22 @@ p {
 
 .photo-slot {
     display: grid;
-    min-height: 150px;
+    aspect-ratio: 16 / 10;
+    min-height: 0;
+    overflow: hidden;
     place-items: center;
     border: 1px dashed #46513b;
     border-radius: 10px;
     background: #0c0f0a;
     color: #747d6a;
     font-size: 0.82rem;
+}
+
+.photo-slot img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
 }
 
 .description-slot {
@@ -376,7 +385,7 @@ p {
     }
 
     .photo-slot {
-        min-height: 180px;
+        aspect-ratio: 16 / 10;
     }
 
     .content-panel {
