@@ -3,69 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090b08">
     <title>Ресурспаки для серверов Stoper'а</title>
-    <!-- Иконка сайта во вкладке браузера -->
     <link rel="icon" type="image/png" href="res/site/лого.png">
+    <link rel="stylesheet" href="res/site/style.css">
+    <script src="res/site/server-status.js" defer></script>
 </head>
-<body style="background-color: black; font-family: sans-serif; color: white; text-align: center; padding-top: 50px;">
-    
-    <h1 style="color: chartreuse; font-size: 3rem; margin-bottom: 20px;">
-        Это специально для необходимостей
-    </h1>
-    
-    <p style="color: #aaaaaa; font-size: 1.5rem; max-width: 600px; margin: 0 auto; line-height: 1.6;">
-        Официальный ресурс <span style="color: chartreuse; font-weight: bold;">ресурспаков</span> для серверов Stoper'а в Майнкрафт. 
-    </p>
-    
-    <div style="margin-top: 30px; font-size: 1.1rem; color: #777777; margin-bottom: 40px;">
-        Создано Grand Theft Air
-    </div>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="res/site/лого.png" alt="" class="brand-logo">
+            <span>Grand Theft Air</span>
+        </a>
+        <span class="header-note">Ресурспаки для серверов Stoper'а</span>
+    </header>
 
-    <!-- Квадратное лого по центру под текстом -->
-    <img src="res/site/лого.png" alt="Логотип" style="width: 150px; height: 150px; object-fit: cover; border-radius: 10px; margin-bottom: 40px;">
+    <main class="container">
+        <section class="hero">
+            <p class="eyebrow">Добро пожаловать</p>
+            <h1>Это специально для необходимостей</h1>
+            <p class="hero-copy">
+                Официальная страница ресурспаков для серверов Stoper'а в Minecraft.
+                Выберите проект, чтобы посмотреть материалы и скачать файл.
+            </p>
+        </section>
 
-    <!-- СЕКЦИЯ СО СПИСКОМ ФАЙЛОВ -->
-    <h2 style="color: white; font-size: 1.8rem; margin-bottom: 20px;">Доступные ресурспаки:</h2>
-    
-    <div style="display: flex; flex-direction: column; align-items: center; gap: 15px; max-width: 450px; margin: 0 auto 50px auto;">
-    
-    <!-- Стили для анимации и изменения цвета при наведении -->
-    <div style="display: flex; flex-direction: column; align-items: center; gap: 15px; max-width: 450px; margin: 0 auto 20px auto;">
-    
-    <!-- Все стили кнопок теперь объявлены один раз -->
-    <style>
-        .pvp-button {
-            display: block; 
-            width: 100%; 
-            padding: 15px; 
-            background-color: #111; 
-            color: chartreuse; 
-            font-weight: bold; 
-            text-decoration: none; 
-            border: 2px solid chartreuse; 
-            border-radius: 8px; 
-            font-size: 1.2rem; 
-            text-align: center;
-            box-sizing: border-box;
-            transition: all 0.3s ease; 
-        }
+        <section class="server-overview" aria-labelledby="server-title">
+            <div class="server-overview-heading">
+                <div>
+                    <p class="eyebrow">Статус сервера</p>
+                    <h2 id="server-title">Minecraft-сервер Stoper'а</h2>
+                </div>
+                <span class="server-ip-status" role="status" aria-live="polite">
+                    IP сервера: 109.195.227.106:25565 · Проверяем...
+                </span>
+            </div>
+            <p class="server-ip-note">Статус проверяется через mcsrvstat.us и обновляется каждые 5 минут.</p>
+            <p class="shared-ip-warning">
+                <strong>Обратите внимание:</strong> этот IP используется для всех проектов Stoper'а.
+            </p>
+        </section>
 
-        .pvp-button:hover {
-            background-color: chartreuse; 
-            color: #111;                  
-            cursor: pointer;              
-            box-shadow: 0 0 15px chartreuse; 
-        }
-    </style>
-        
-    <!-- Первая кнопка -->
-    <a href="https://dyristika.github.io/GrandTheftAirOffneeds/res/minecraft/resourcespacks/iantar.zip" 
-       target="_blank" 
-       rel="noopener noreferrer" 
-       class="pvp-button">
-        [Скачать] $missing name$: project_iantar
-    </a>
+        <section class="projects" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <p class="eyebrow">Коллекция</p>
+                <h2 id="projects-title">Доступные проекты</h2>
+            </div>
 
-</div>
+            <div class="project-grid">
+                <a class="project-card" href="Project_iantar.html">
+                    <span class="project-label">Сборка</span>
+                    <h3>Project_iantar</h3>
+                    <p>Страница проекта, материалы и скачивание.</p>
+                    <span class="text-link">Открыть страницу <span aria-hidden="true">→</span></span>
+                </a>
+
+                <a class="project-card" href="Winter.html">
+                    <span class="project-label">Сборка</span>
+                    <h3>Winter</h3>
+                    <p>Страница проекта, материалы и скачивание.</p>
+                    <span class="text-link">Открыть страницу <span aria-hidden="true">→</span></span>
+                </a>
+            </div>
+        </section>
+
+        <footer class="site-footer">Создано Grand Theft Air</footer>
+    </main>
 </body>
 </html>
